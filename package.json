@@ -1,0 +1,12 @@
+{
+  "name": "event-website",
+  "version": "1.0.0",
+  "description": "A single-page website for a tech event.",
+  "main": "generate-data.js",
+  "scripts": {
+    "start": "node generate-data.js && node build.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,11 @@
+# Dependencies
+/node_modules
+
+# Build output
+/dist
+
+# Generated data
+/public/talks.json
+
+# macOS
+.DS_Store

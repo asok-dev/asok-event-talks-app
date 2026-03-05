@@ -1,0 +1,122 @@
+[
+  {
+    "type": "talk",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": [
+      "Jane Doe"
+    ],
+    "categories": [
+      "JavaScript",
+      "Web Development",
+      "Frontend"
+    ],
+    "description": "A deep dive into the latest trends and future directions of popular JavaScript frameworks."
+  },
+  {
+    "type": "break",
+    "title": "Coffee Break",
+    "startTime": "11:00 AM",
+    "endTime": "11:10 AM"
+  },
+  {
+    "type": "talk",
+    "startTime": "11:10 AM",
+    "endTime": "12:10 PM",
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": [
+      "John Smith"
+    ],
+    "categories": [
+      "Node.js",
+      "API",
+      "Backend"
+    ],
+    "description": "Learn how to design and build APIs that can handle millions of requests."
+  },
+  {
+    "type": "break",
+    "title": "Coffee Break",
+    "startTime": "12:10 PM",
+    "endTime": "12:20 PM"
+  },
+  {
+    "type": "talk",
+    "startTime": "12:20 PM",
+    "endTime": "01:20 PM",
+    "title": "State of Machine Learning in 2026",
+    "speakers": [
+      "Ada Lovelace",
+      "Alan Turing"
+    ],
+    "categories": [
+      "Machine Learning",
+      "AI",
+      "Data Science"
+    ],
+    "description": "An overview of the latest advancements in machine learning and artificial intelligence."
+  },
+  {
+    "type": "break",
+    "title": "Lunch Break",
+    "startTime": "01:20 PM",
+    "endTime": "02:20 PM"
+  },
+  {
+    "type": "talk",
+    "startTime": "02:20 PM",
+    "endTime": "03:20 PM",
+    "title": "Cybersecurity in a Quantum World",
+    "speakers": [
+      "Grace Hopper"
+    ],
+    "categories": [
+      "Cybersecurity",
+      "Quantum Computing"
+    ],
+    "description": "Exploring the challenges and opportunities in cybersecurity with the advent of quantum computing."
+  },
+  {
+    "type": "break",
+    "title": "Coffee Break",
+    "startTime": "03:20 PM",
+    "endTime": "03:30 PM"
+  },
+  {
+    "type": "talk",
+    "startTime": "03:30 PM",
+    "endTime": "04:30 PM",
+    "title": "The Art of UI/UX Design",
+    "speakers": [
+      "Steve Jobs"
+    ],
+    "categories": [
+      "UI/UX",
+      "Design",
+      "Frontend"
+    ],
+    "description": "Principles and practices for creating beautiful, intuitive, and user-friendly interfaces."
+  },
+  {
+    "type": "break",
+    "title": "Coffee Break",
+    "startTime": "04:30 PM",
+    "endTime": "04:40 PM"
+  },
+  {
+    "type": "talk",
+    "startTime": "04:40 PM",
+    "endTime": "05:40 PM",
+    "title": "DevOps for Modern Applications",
+    "speakers": [
+      "Linus Torvalds"
+    ],
+    "categories": [
+      "DevOps",
+      "CI/CD",
+      "Cloud"
+    ],
+    "description": "Best practices for building, testing, and deploying modern applications using DevOps principles."
+  }
+]
